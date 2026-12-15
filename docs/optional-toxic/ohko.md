@@ -10,7 +10,7 @@ Referência: [Wolfey, #8 · 7:57](https://www.youtube.com/watch?v=621lrISdNi8&t=
 
 ## O plano
 
-Mega Hawlucha usa Entrainment no Snorlax aliado para passar No Guard; Snorlax usa Fissure ou Horn Drill. A IA procura uma opção sem imunidade de tipo conhecida, Sturdy revelado ou diferença de nível impeditiva. Em Trick Room, aguarda a transferência antes de tentar o OHKO.
+Mega Hawlucha usa Entrainment no Snorlax aliado para passar No Guard; Snorlax usa Fissure. A IA procura uma opção sem imunidade de tipo conhecida, Sturdy revelado ou diferença de nível impeditiva. Em Trick Room, aguarda a transferência antes de tentar o OHKO.
 
 ## Como responder
 
@@ -23,7 +23,7 @@ No Guard não ignora Protect, Sturdy, imunidades nem a restrição de nível de 
 | Pokémon | Habilidade | Item | Natureza | EVs | Golpes |
 |---|---|---|---|---|---|
 | Hawlucha | `limber` | `mega_showdown:hawluchanite` | jolly | HP 4, ATK 252, SPE 252 | `entrainment`, `closecombat`, `acrobatics`, `protect` |
-| Snorlax | `thickfat` | `cobblemon:sitrus_berry` | careful | HP 252, DEF 252, SPD 4 | `fissure`, `horndrill`, `bodyslam`, `protect` |
+| Snorlax | `thickfat` | `cobblemon:sitrus_berry` | careful | HP 252, DEF 252, SPD 4 | `fissure`, `rest`, `bodyslam`, `protect` |
 | Clefairy | `friendguard` | `cobblemon:eviolite` | bold | HP 252, DEF 252, SPD 4 | `followme`, `helpinghand`, `moonblast`, `protect` |
 | Incineroar | `intimidate` | `cobblemon:sitrus_berry` | careful | HP 252, ATK 4, SPD 252 | `fakeout`, `flareblitz`, `knockoff`, `partingshot` |
 

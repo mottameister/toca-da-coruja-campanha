@@ -23,7 +23,7 @@ Haze remove os boosts sem checar evasão; phazing, Taunt e golpes que ignoram ev
 | Pokémon | Habilidade | Item | Natureza | EVs | Golpes |
 |---|---|---|---|---|---|
 | Drifblim | `unburden` | `cobblemon:psychic_seed` | bold | HP 252, DEF 252, SPD 4 | `minimize`, `strengthsap`, `batonpass`, `shadowball` |
-| Tapulele | `psychicsurge` | `cobblemon:twisted_spoon` | modest | HP 4, SPA 252, SPE 252 | `psychic`, `moonblast`, `helpinghand`, `protect` |
+| Tapulele | `psychicsurge` | `cobblemon:twisted_spoon` | modest | HP 4, SPA 252, SPE 252 | `psychic`, `moonblast`, `taunt`, `protect` |
 | Espeon | `magicbounce` | `cobblemon:leftovers` | timid | HP 4, SPA 252, SPE 252 | `storedpower`, `dazzlinggleam`, `calmmind`, `protect` |
 | Incineroar | `intimidate` | `cobblemon:sitrus_berry` | careful | HP 252, ATK 4, SPD 252 | `fakeout`, `flareblitz`, `knockoff`, `partingshot` |
 
