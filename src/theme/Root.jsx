@@ -1,7 +1,9 @@
 import React,{useState,useEffect,useRef} from 'react';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import trainers from '../data/trainers.json';
+import baseTrainers from '../data/trainers.json';
+import toxicTrainers from '../data/toxic-trainers.json';
+const trainers=[...baseTrainers,...toxicTrainers];
 export default function Root({children}) {
  const en=useDocusaurusContext().i18n.currentLocale==='en';
  const [open,setOpen]=useState(false),[query,setQuery]=useState('');

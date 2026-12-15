@@ -30,3 +30,5 @@ body{background:radial-gradient(ellipse at 75% 10%,#5488a817,transparent 45%),va
 .featured-character{position:absolute;top:2px;right:0;float:none;margin:0;width:100px;height:145px}.featured-trainer .mini-party{width:calc(100% - 78px);min-height:130px}.featured-trainer h3{clear:none}@media(max-width:600px){.featured-character{width:110px;height:155px}.featured-trainer .mini-party{min-height:145px;width:calc(100% - 85px)}}
 
 .catalog-character{height:150px}.trainer-card .mini-party{margin-top:55px}.theme-doc-markdown:has(>.trainer-character)>table:first-of-type{width:calc(100% - 215px)}@media(max-width:600px){.trainer-character{float:none;display:block;width:100%;height:180px;margin:5px auto 15px}.theme-doc-markdown:has(>.trainer-character)>table:first-of-type{width:100%}}
+
+.trainer-card--toxic small{display:block}.trainer-card--toxic .mini-party{flex-wrap:wrap;gap:6px;margin-top:20px;min-height:75px;align-content:center}.toxic-species{padding:4px 8px;border:1px solid var(--line);border-radius:8px;font-size:11px;color:var(--ifm-font-color-base)}

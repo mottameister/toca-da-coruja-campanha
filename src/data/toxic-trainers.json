@@ -1,0 +1,155 @@
+[
+  {
+    "id": "tdc_toxicos_imprison",
+    "name": "Eco, o Imitador",
+    "url": "/optional-toxic/imprison",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 35,
+    "optional": true,
+    "order": null,
+    "team": [
+      "smeargle",
+      "clefairy",
+      "incineroar",
+      "garchomp"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_truant",
+    "name": "Dora, a Fiscal da Folga",
+    "url": "/optional-toxic/truant",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 45,
+    "optional": true,
+    "order": null,
+    "team": [
+      "durant",
+      "gothitelle",
+      "scrafty",
+      "amoonguss"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_ohko",
+    "name": "Hugo, o Tudo ou Nada",
+    "url": "/optional-toxic/ohko",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 65,
+    "optional": true,
+    "order": null,
+    "team": [
+      "hawlucha",
+      "snorlax",
+      "clefairy",
+      "incineroar"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_normalize",
+    "name": "Norma, a Padronizadora",
+    "url": "/optional-toxic/normalize",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 60,
+    "optional": true,
+    "order": null,
+    "team": [
+      "gengar",
+      "delcatty",
+      "gothitelle",
+      "haunter"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_batonpass",
+    "name": "Brisa, a Inalcançável",
+    "url": "/optional-toxic/batonpass",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 50,
+    "optional": true,
+    "order": null,
+    "team": [
+      "drifblim",
+      "tapulele",
+      "espeon",
+      "incineroar"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_encore",
+    "name": "Bis, o Repetidor",
+    "url": "/optional-toxic/encore",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 55,
+    "optional": true,
+    "order": null,
+    "team": [
+      "gengar",
+      "whimsicott",
+      "gothitelle",
+      "screamtail"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_rockslide",
+    "name": "Cascalho, o Sem Vez",
+    "url": "/optional-toxic/rockslide",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 30,
+    "optional": true,
+    "order": null,
+    "team": [
+      "tyranitar",
+      "excadrill",
+      "lycanroc",
+      "hitmontop"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_moody",
+    "name": "Breu, o Alquimista",
+    "url": "/optional-toxic/moody",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 70,
+    "optional": true,
+    "order": null,
+    "team": [
+      "muk",
+      "smeargle",
+      "incineroar",
+      "amoonguss"
+    ],
+    "expansion": true
+  },
+  {
+    "id": "tdc_toxicos_guardsplit",
+    "name": "Clara, a Inabalável",
+    "url": "/optional-toxic/guardsplit",
+    "category": "Clube dos Tóxicos",
+    "categoryEn": "Toxic Club",
+    "level": 75,
+    "optional": true,
+    "order": null,
+    "team": [
+      "shuckle",
+      "chansey",
+      "gothitelle",
+      "amoonguss"
+    ],
+    "expansion": true
+  }
+]

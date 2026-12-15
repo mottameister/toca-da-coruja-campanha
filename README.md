@@ -27,3 +27,9 @@ A interface usa renders transparentes de 120 espécies, extraídos dos modelos e
 A documentação separa implementação no pacote de comportamento em jogo. Batalhas, reinício dos scripts e exibição dos diálogos da candidata ainda dependem de teste no Minecraft. Esta cópia não confirma publicação da 2.0 no Modrinth. Não apresenta item de assinatura como recompensa.
 
 Publicação no projeto Vercel `owls-nest-wiki`, associado ao domínio `wiki.mottameister.xyz`.
+
+## Clube dos Tóxicos — candidata 2.1
+
+`python ../tools/generate_toxic.py` gera nove encontros opcionais da expansão em `../expansion/resources`, fichas PT-BR/EN-US em `optional-toxic/` e um catálogo separado. Não altera os 27 times da base. A busca e o catálogo incluem ambos. Os números da jornada principal continuam descrevendo a 2.0.
+
+As fichas distinguem a candidata de uma release publicada, registram os minutos do vídeo de referência, os times recriados para a campanha e as respostas aos combos. Dive Cats está documentado como incompatível com as regras atuais e não aparece como treinador implementado. Ver `../expansion/README.md` para build e limites de aceitação. A atualização local da wiki não confirma publicação na Vercel.

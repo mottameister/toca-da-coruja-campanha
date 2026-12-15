@@ -61,6 +61,22 @@ module.exports = {
         "mechanics/items"
       ]
     },
+    {
+      "type": "category",
+      "label": "Clube dos Tóxicos",
+      "items": [
+        "optional-toxic/index",
+        "optional-toxic/imprison",
+        "optional-toxic/truant",
+        "optional-toxic/ohko",
+        "optional-toxic/normalize",
+        "optional-toxic/batonpass",
+        "optional-toxic/encore",
+        "optional-toxic/rockslide",
+        "optional-toxic/moody",
+        "optional-toxic/guardsplit"
+      ]
+    },
     "download",
     "roadmap"
   ]
