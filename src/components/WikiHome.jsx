@@ -8,7 +8,7 @@ export default function WikiHome() {
   const en = i18n.currentLocale === 'en';
   const t = (pt, eng) => en ? eng : pt;
   return <div className="wiki-home">
-    <div className="home-kicker"><span className="status-dot" /> {t('O GUIA DA SUA PRÓXIMA AVENTURA', 'YOUR NEXT ADVENTURE STARTS HERE')} <span className="version-pill">2.0</span></div>
+    <div className="home-kicker"><span className="status-dot" /> {t('O GUIA DA SUA PRÓXIMA AVENTURA', 'YOUR NEXT ADVENTURE STARTS HERE')} <span className="version-pill">2.1</span></div>
     <section className="wiki-hero">
       <div className="hero-copy"><p className="eyebrow">COBBLEMON × TOCA DA CORUJA</p>
         <h1>{t('Sua dupla.', 'Your duo.')}<br/>{t('Sua estratégia.', 'Your strategy.')}<br/><em>{t('Seu corujão.', 'Your adventure.')}</em></h1>
@@ -31,12 +31,12 @@ export default function WikiHome() {
         ['01','/campaign/full-progression',t('A jornada completa','The full journey'),t('26 encontros, oito líderes e o caminho até o Campeão Motta.','26 encounters, eight leaders and the path to Champion Motta.'),'↗'],
         ['02','/trainers/',t('Conheça seus rivais','Know your rivals'),t('Times, golpes, itens e a dupla que abre cada batalha.','Teams, moves, items and the leads for every battle.'),'↗'],
         ['03','/mechanics/battle-format',t('Pense em dupla','Think in doubles'),t('Entenda as aberturas, o clima e as mecânicas especiais.','Understand openings, weather and battle gimmicks.'),'↗'],
-        ['04','/optional-toxic/',t('Clube dos Tóxicos','Toxic Club'),t('Nove desafios opcionais na candidata 2.1, inspirados no Wolfey.','Nine optional challenges in the 2.1 candidate, inspired by Wolfey.'),'↗']
+        ['04','/optional-toxic/',t('Clube dos Tóxicos','Toxic Club'),t('Nove desafios opcionais na campanha, inspirados no Wolfey.','Nine optional challenges during the campaign, inspired by Wolfey.'),'↗']
       ].map(([n,url,title,desc,arrow])=><Link className="guide-card" key={n} to={url}><span className="guide-number">{n}</span><h3>{title}</h3><p>{desc}</p><span className="guide-arrow">{arrow}</span></Link>)}</div>
     </section>
     <section className="home-section"><div className="section-heading"><div><p className="eyebrow">{t('A TOCA TEM PERSONALIDADE','MEET THE COMMUNITY')}</p><h2>{t('Gente nossa. Batalhas memoráveis.','Familiar faces. Memorable battles.')}</h2></div><Link to="/trainers/">{t('Explorar os encontros','Explore all encounters')} →</Link></div>
       <div className="featured-trainers">{[trainers[1],trainers.find(x=>x.id==='tdc_campeao_motta'),trainers.find(x=>x.optional)].map(c=><Link className="featured-trainer" key={c.id} to={c.url}><img className="featured-character" loading="lazy" src={'/img/characters/'+c.id+'.webp'} alt={c.name}/><div className="mini-party">{c.team.slice(0,3).map(s=><img key={s} loading="lazy" src={'/img/models/'+s+'.webp'} alt={s}/>)}</div><small>{en?c.categoryEn:c.category} · Lv. {c.level}</small><h3>{c.name}</h3><span>{c.optional?t('Desafio opcional','Optional challenge'):t('Ver o encontro','View encounter')} ↗</span></Link>)}</div>
     </section>
-    <aside className="release-note"><span className="version-pill">2.0.0</span><div><strong>{t('Cada treinador com um plano. Cada encontro com uma voz.','Every trainer has a plan. Every encounter has a voice.')}</strong><p>{t('Aberturas programadas e diálogos personalizados. Conteúdo baseado na candidata 2.0; testes em jogo ainda pendentes.','Scripted openings and custom dialogue. Based on the 2.0 candidate; in-game validation is still pending.')}</p></div><Link to="/roadmap">{t('O que mudou','What changed')} ↗</Link></aside>
+    <aside className="release-note"><span className="version-pill">2.1.0</span><div><strong>{t('Cada treinador com um plano. Cada encontro com uma voz.','Every trainer has a plan. Every encounter has a voice.')}</strong><p>{t('Times estratégicos e diálogos personalizados, com nove desafios opcionais do Clube dos Tóxicos.','Strategic teams and custom dialogue, including nine optional Toxic Club challenges.')}</p></div><Link to="/roadmap">{t('O que mudou','What changed')} ↗</Link></aside>
   </div>;
 }

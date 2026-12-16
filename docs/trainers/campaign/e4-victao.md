@@ -4,7 +4,7 @@ title: "Elite 4 Victão"
 
 <img className="trainer-character" src="/img/characters/tdc_e4_victao.webp" alt="Elite 4 Victão" />
 
-Ficha revisada a partir dos dados da **2.0.0 candidata**. Abra os detalhes para consultar o time completo.
+Ficha com os dados da campanha. Abra os detalhes para consultar o time completo.
 
 | Encontro | Informação |
 | --- | --- |

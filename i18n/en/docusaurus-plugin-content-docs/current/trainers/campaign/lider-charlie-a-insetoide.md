@@ -4,7 +4,7 @@ title: "Charlie, A Insetoide"
 
 <img className="trainer-character" src="/img/characters/tdc_lider_charlie_a_insetoide.webp" alt="Charlie, A Insetoide" />
 
-Reference extracted from the **2.0.0 candidate**. Expand the sections to inspect the full team.
+Campaign trainer reference. Expand the sections to inspect the full team.
 
 | Encounter | Details |
 | --- | --- |

@@ -2,8 +2,6 @@
 title: "Entrainment Trap"
 ---
 
-**Candidata 2.1.0-alpha.1:** conteúdo implementado no pacote de teste. Batalhas no Minecraft, aparição dos NPCs e diálogos ainda precisam de validação. Não é anúncio de uma versão publicada.
-
 **Dora, a Fiscal da Folga** · Lv. 45 · opcional durante a campanha
 
 Referência: [Wolfey, #9 · 5:04](https://www.youtube.com/watch?v=621lrISdNi8&t=304s).

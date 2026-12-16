@@ -2,16 +2,17 @@
 title: "Install and update"
 ---
 
-## Version 2.0 requirements
+## Version 2.1 requirements
 
 | Component | Version |
 |---|---|
 | Minecraft | 1.21.1 |
 | Fabric Loader | 0.15.0 or later |
-| Cobblemon | 1.8.2 or later |
+| Cobblemon | 1.8.4 or later |
 | RCT API | 0.16.2-beta or later |
 | RCT Mod | Compatible; inspected reference: 0.19.2 |
-| Mega Showdown and ZA Mega | Required for team items and Megas |
+| Mega Showdown | 1.4 or later, compatible with Cobblemon 1.8.4 |
+| ZA Mega | Required for base campaign items and Megas |
 
 ## Installation
 
@@ -23,9 +24,6 @@ title: "Install and update"
 
 [Published releases on Modrinth](https://modrinth.com/mod/toca-da-coruja-campanha)
 
-## About this reference
-
-This wiki describes the local 2.0.0 candidate, which is not confirmation of a published Modrinth release. Package and data checks passed; Minecraft battles and dialogue display still require testing.
 
 ## Missing dialogue
 

@@ -2,8 +2,6 @@
 title: "Rock Slide em dupla"
 ---
 
-**Candidata 2.1.0-alpha.1:** conteúdo implementado no pacote de teste. Batalhas no Minecraft, aparição dos NPCs e diálogos ainda precisam de validação. Não é anúncio de uma versão publicada.
-
 **Cascalho, o Sem Vez** · Lv. 30 · opcional durante a campanha
 
 Referência: [Wolfey, #4 · 19:32](https://www.youtube.com/watch?v=621lrISdNi8&t=1172s).

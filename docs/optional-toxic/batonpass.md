@@ -2,8 +2,6 @@
 title: "Drifblim: Minimize + Baton Pass"
 ---
 
-**Candidata 2.1.0-alpha.1:** conteúdo implementado no pacote de teste. Batalhas no Minecraft, aparição dos NPCs e diálogos ainda precisam de validação. Não é anúncio de uma versão publicada.
-
 **Brisa, a Inalcançável** · Lv. 50 · opcional durante a campanha
 
 Referência: [Wolfey, #6 · 13:24](https://www.youtube.com/watch?v=621lrISdNi8&t=804s).

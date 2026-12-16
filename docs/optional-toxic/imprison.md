@@ -2,8 +2,6 @@
 title: "Imprison + Transform"
 ---
 
-**Candidata 2.1.0-alpha.1:** conteúdo implementado no pacote de teste. Batalhas no Minecraft, aparição dos NPCs e diálogos ainda precisam de validação. Não é anúncio de uma versão publicada.
-
 **Eco, o Imitador** · Lv. 35 · opcional durante a campanha
 
 Referência: [Wolfey, #10 · 1:04](https://www.youtube.com/watch?v=621lrISdNi8&t=64s).

@@ -2,8 +2,6 @@
 title: "Chansey + Shuckle"
 ---
 
-**Candidata 2.1.0-alpha.1:** conteúdo implementado no pacote de teste. Batalhas no Minecraft, aparição dos NPCs e diálogos ainda precisam de validação. Não é anúncio de uma versão publicada.
-
 **Clara, a Inabalável** · Lv. 75 · opcional durante a campanha
 
 Referência: [Wolfey, #1 · 30:51](https://www.youtube.com/watch?v=621lrISdNi8&t=1851s).

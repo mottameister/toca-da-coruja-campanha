@@ -4,7 +4,7 @@ title: "Bathilda, A Assombração"
 
 <img className="trainer-character" src="/img/characters/tdc_lider_bathilda_a_assombracao.webp" alt="Bathilda, A Assombração" />
 
-Ficha revisada a partir dos dados da **2.0.0 candidata**. Abra os detalhes para consultar o time completo.
+Ficha com os dados da campanha. Abra os detalhes para consultar o time completo.
 
 | Encontro | Informação |
 | --- | --- |

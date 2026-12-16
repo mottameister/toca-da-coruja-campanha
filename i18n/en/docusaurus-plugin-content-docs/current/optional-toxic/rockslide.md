@@ -2,8 +2,6 @@
 title: "Rock Slide em dupla"
 ---
 
-**2.1.0-alpha.1 candidate:** implemented in the test package. Minecraft battles, NPC spawning and dialogue still require validation. This is not an announcement of a published release.
-
 **Cascalho, o Sem Vez** · Lv. 30 · optional during the campaign
 
 Reference: [Wolfey, #4 · 19:32](https://www.youtube.com/watch?v=621lrISdNi8&t=1172s).

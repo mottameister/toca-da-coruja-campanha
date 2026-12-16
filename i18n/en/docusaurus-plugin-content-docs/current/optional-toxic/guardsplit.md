@@ -2,8 +2,6 @@
 title: "Chansey + Shuckle"
 ---
 
-**2.1.0-alpha.1 candidate:** implemented in the test package. Minecraft battles, NPC spawning and dialogue still require validation. This is not an announcement of a published release.
-
 **Clara, a Inabalável** · Lv. 75 · optional during the campaign
 
 Reference: [Wolfey, #1 · 30:51](https://www.youtube.com/watch?v=621lrISdNi8&t=1851s).

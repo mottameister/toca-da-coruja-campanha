@@ -2,16 +2,17 @@
 title: "Instalar e atualizar"
 ---
 
-## Requisitos da 2.0
+## Requisitos da 2.1
 
 | Componente | Versão |
 |---|---|
 | Minecraft | 1.21.1 |
 | Fabric Loader | 0.15.0 ou superior |
-| Cobblemon | 1.8.2 ou superior |
+| Cobblemon | 1.8.4 ou superior |
 | RCT API | 0.16.2-beta ou superior |
 | RCT Mod | Compatível com os requisitos acima; referência consultada: 0.19.2 |
-| Mega Showdown e ZA Mega | Necessários para os itens e Megas dos times |
+| Mega Showdown | 1.4 ou superior, compatível com Cobblemon 1.8.4 |
+| ZA Mega | Necessário para os itens e Megas da campanha base |
 
 ## Instalação
 
@@ -23,9 +24,6 @@ title: "Instalar e atualizar"
 
 [Ver versões publicadas no Modrinth](https://modrinth.com/mod/toca-da-coruja-campanha)
 
-## Sobre a 2.0 desta wiki
-
-O conteúdo foi revisado a partir da candidata local 2.0.0. Isso não confirma que essa versão já esteja publicada no Modrinth. Integridade e dados passaram em verificações estáticas; combate e exibição de diálogos ainda precisam de teste no Minecraft.
 
 ## Não vejo os diálogos
 

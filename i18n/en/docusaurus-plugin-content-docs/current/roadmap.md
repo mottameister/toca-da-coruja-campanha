@@ -2,7 +2,7 @@
 title: "What changed in 2.0"
 ---
 
-## Implemented in the candidate
+## Campaign content
 
 - 27 trainer opening scripts with 56 actions.
 - Reordered leads for some teams; species and attributes preserved from 1.0.3.
@@ -11,9 +11,6 @@ title: "What changed in 2.0"
 - PT-BR and EN-US language resources.
 - Tokito documented as an optional Coruja Cup encounter.
 
-## Pending validation
-
-Actual battles, script resets after interruption and Minecraft speech-bubble/chat display. Parser validation does not establish these behaviours.
 
 ## Future ideas
 

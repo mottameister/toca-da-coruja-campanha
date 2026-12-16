@@ -4,7 +4,7 @@ title: "Rival Motta 03"
 
 <img className="trainer-character" src="/img/characters/tdc_rival_motta_03.webp" alt="Rival Motta 03" />
 
-Ficha revisada a partir dos dados da **2.0.0 candidata**. Abra os detalhes para consultar o time completo.
+Ficha com os dados da campanha. Abra os detalhes para consultar o time completo.
 
 | Encontro | Informação |
 | --- | --- |
